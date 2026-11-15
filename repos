@@ -38,6 +38,7 @@ https://github.com/BuSung-dev/SpoofMyDevice.git#wiki=1|lfs=1|wiki_lfs=1|private=
 https://github.com/BuSung-dev/SpoofMyDevice_Devices.git#wiki=1|lfs=1|wiki_lfs=1|private=1
 https://github.com/okhsunrog/vpnhide.git#wiki=1|lfs=1|wiki_lfs=1|private=1
 https://github.com/soranerai/vpnhide_next.git#wiki=1|lfs=1|wiki_lfs=1|private=1
+https://github.com/soranerai/vpnhide_next_backend.git#wiki=1|lfs=1|wiki_lfs=1|private=1
 https://github.com/CHIZI-0618/AndroidTProxyShell.git#wiki=1|lfs=1|wiki_lfs=1|private=1
 https://github.com/CHIZI-0618/box4magisk.git#wiki=1|lfs=1|wiki_lfs=1|private=1
 https://github.com/Fanju6/NetProxy-Magisk.git#wiki=1|lfs=1|wiki_lfs=1|private=1
@@ -88,7 +89,8 @@ https://github.com/1vivy/gbl_root_canoe.git#wiki=1|lfs=1|wiki_lfs=1|private=1
 https://github.com/1vivy/gbl-chainload.git#wiki=1|lfs=1|wiki_lfs=1|private=1
 https://github.com/JingMatrix/pixel-ksu-root.git#wiki=1|lfs=1|wiki_lfs=1|private=1
 https://github.com/mitschud/DirtyFrag.git#wiki=1|lfs=1|wiki_lfs=1|private=1
-https://github.com/Yunnijian/Shark.git#wiki=1|lfs=1|wiki_lfs=1|private=1
+#https://github.com/Yunnijian/Shark.git#wiki=1|lfs=1|wiki_lfs=1|private=1
+https://gitee.com/puci1/Shark.git#wiki=1|lfs=1|wiki_lfs=1|private=1
 https://github.com/YuKongA/CVE-2026-98260.git#wiki=1|lfs=1|wiki_lfs=1|private=1
 https://github.com/AzirX1337/CVE-2026-98260-OnePlus16-PYB110-Jailbreak.git#wiki=1|lfs=1|wiki_lfs=1|private=1
 https://github.com/AzirX1337/CVE-2026-98260-PMX110-Root618-Jailbreak.git#wiki=1|lfs=1|wiki_lfs=1|private=1
